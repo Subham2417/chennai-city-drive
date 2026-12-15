@@ -118,7 +118,7 @@ for(let i=0;i<34;i++){
  if(x>200)continue;
  let scooter=new THREE.Group();let paint=mat([0x283c56,0xb8322c,0xe4e5df,0x277c61][i%4],.35,.25);
  let body=new THREE.Mesh(new THREE.SphereGeometry(.48,12,8),paint);body.scale.set(.55,.55,1.15);body.position.y=.72;scooter.add(body);
- for(let zz of [-.72,.72]){let wheel=new THREE.Mesh(new THREE.TorusGeometry(.27,.08,8,14),rubber);wheel.rotation.y=Math.PI/2;wheel.position.set(0,.3,zz);scooter.add(wheel)}
+ for(let zz of [-.72,.72]){let wheel=new THREE.Mesh(new THREE.TorusGeometry(.27,.08,8,14),scooterRubber);wheel.rotation.y=Math.PI/2;wheel.position.set(0,.3,zz);scooter.add(wheel)}
  scooter.position.set(x,.05,z);scooter.rotation.y=Math.random()*Math.PI;scene.add(scooter);
 }
 // landmark-style towers, temple gopuram, stadium
