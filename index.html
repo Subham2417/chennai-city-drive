@@ -101,7 +101,7 @@ for(let gx=-4;gx<=4;gx++)for(let gz=-4;gz<=4;gz++){
 }
 // More street-level detail: lane paint, shopfronts, balconies, signage and roadside clutter.
 const lanePaint=mat(0xe9e3cb,.9),shopSign=mat(0x173b50,.55),warmGlass=mat(0x8eb4b7,.3,.1);
-const rubber=mat(0x101216,.92);
+const scooterRubber = mat(0x101216, 0.92);
 for(let road=-4;road<=4;road++)for(let k=-8;k<=8;k++){
  const p=k*24;box(scene,p,.025,road*48,5,.025,.16,lanePaint,false);box(scene,road*48,.025,p,.16,.025,5,lanePaint,false);
 }
