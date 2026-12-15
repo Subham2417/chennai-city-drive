@@ -1,31 +1,26 @@
-# Chennai City Drive — Enhanced Open World
+# NEON BAY — Sunset Coast Drive
 
-A free, browser-based 3D driving prototype set in a fictionalised Chennai-inspired city. Built with Three.js and designed for GitHub Pages.
+A free browser-based 3D open-world coastal driving game built with Three.js. Designed for GitHub Pages.
 
 ## Publish on GitHub Pages
-1. Create a public GitHub repository named `chennai-city-drive`.
-2. Upload `index.html` and `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then click **Save**.
-6. Your game will be available at `https://YOUR-USERNAME.github.io/chennai-city-drive/`.
+1. Open your repository: https://github.com/subham2417/chennai-city-drive
+2. Replace the existing `index.html` and `README.md` with the files in this folder.
+3. Commit the changes to the `main` branch.
+4. In GitHub, open **Settings → Pages** and confirm **Deploy from a branch**, branch `main`, folder `/ (root)`.
+5. Wait for the Pages deployment to finish, then open https://subham2417.github.io/chennai-city-drive/ .
+6. Hard-refresh the page: `Cmd + Shift + R`.
 
 ## Controls
-- **W / Up Arrow:** accelerate
-- **S / Down Arrow:** reverse / brake
-- **A / D** or **Left / Right:** steer
-- **Shift:** boost
-- **C:** switch vehicle
-- **R:** reset position
-- **Mouse drag:** look around
-- Touch screens have on-screen driving controls.
-
-## Enhanced version includes
-- More detailed procedural vehicle shapes, metallic paint, glass, bumpers, lights, wheels and trim
-- Optional detailed Ferrari GLB sport coupe loaded from the Three.js public examples repository, with a built-in fallback if unavailable
-- More detailed pedestrians, street shops, facade details, lane markings, parked scooters and street props
-- Chennai-inspired Marina coastline, city grid and landmark-style architecture
-- Ambient traffic, speedometer and neighbourhood HUD
+- W / Up: accelerate
+- S / Down: reverse / brake
+- A / Left and D / Right: steer
+- Shift: nitro boost
+- C: switch vehicle
+- R: reset to Ocean Drive
+- Mouse drag: orbit the chase camera
+- Mobile: on-screen driving controls
 
 ## Notes
-This is an original independent prototype, not an official GTA product or a recreation of GTA 6. It is not a photorealistic AAA game and the city is fictionalised rather than a precise geographic replica of Chennai. The optional sport-car model and Three.js library load from public CDNs, so an internet connection is required. Model availability can depend on the hosting source.
+- The game uses Three.js from jsDelivr, so an internet connection is required.
+- The city, traffic and vehicles are generated procedurally in the browser; no paid assets or hosting are required.
+- GitHub Pages hosting is free for public repositories.
